@@ -1,4 +1,4 @@
-- [Home](Home.md)
-- [Data Repository](Data\ Repository.md)
+- [Home](Home)
+- [Data Repository](Data\ Repository)
     * [Flat]()
     * [Semi-detached]()
